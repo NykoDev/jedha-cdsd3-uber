@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=5.22
+geopandas>=0.14
+geodatasets>=2023.12
+h3>=4.1
+streamlit>=1.35
+jupyter>=1.0
